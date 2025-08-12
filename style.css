@@ -1,0 +1,79 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fdfdfd;
+    color: #333;
+}
+
+header {
+    background-color: #0080ff;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.sobre {    
+    padding: 20px;
+    text-align: center;
+    background-color: #f3e5f5;
+}
+
+.sobre img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.evento {
+    padding: 20px;
+    background-color: #ffe082;
+    text-align: center;
+}
+
+.brinquedos {
+    padding: 20px;
+    background: linear-gradient(to right, #ff8a65, #ffd54f);
+    text-align: center;
+    color: #fff;
+}
+
+.brinquedos h2 {
+    font-size: 28px;
+}
+
+.brinquedos .imagens {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.brinquedos img {
+    width: 250px;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.doacao {
+    padding: 20px;
+    background-color: #e0e0e0;
+    text-align: center;
+}
+
+.doacao img {
+    max-width: 100%;
+    height: auto;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+footer {
+    background-color: #424242;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
